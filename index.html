@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metin (@bynextex) - Developer Portfolio</title>
+  <meta name="description" content="Personal developer portfolio of Metin (bynextex) - Blockchain (Sui / Move), Python, and Web Development." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-main">
+        <h1 class="name">Metin</h1>
+        <p class="handle">@bynextex</p>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn btn-outline" aria-label="Toggle theme">
+          <span id="theme-icon">Light</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="tagline">
+        Software developer focused on smart contracts on the <strong>Sui blockchain</strong> using <strong>Move</strong>, Python automation, and developer tools.
+      </p>
+      <div class="links">
+        <a href="https://github.com/bynextex" target="_blank" rel="noopener noreferrer" class="link-badge">
+          GitHub: @bynextex
+        </a>
+        <a href="https://x.com/kuntekul" target="_blank" rel="noopener noreferrer" class="link-badge">
+          X: @kuntekul
+        </a>
+      </div>
+    </section>
+
+    <section class="tech-stack">
+      <h2>Tech Stack</h2>
+      <div class="tags">
+        <span class="tag">Move (Sui)</span>
+        <span class="tag">Python</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Chrome Extensions API</span>
+        <span class="tag">Streamlit</span>
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">Git</span>
+      </div>
+    </section>
+
+    <section class="projects">
+      <div class="projects-header">
+        <h2>Open Source Projects</h2>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="blockchain">Blockchain</button>
+          <button class="filter-btn" data-filter="python">Python</button>
+          <button class="filter-btn" data-filter="web">Web & Tools</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="card" data-category="blockchain">
+          <div class="card-header">
+            <h3>sui-token-vesting</h3>
+            <span class="lang-tag">Move</span>
+          </div>
+          <p class="card-desc">
+            Linear token vesting smart contract for the Sui blockchain with configurable cliff periods, timestamp-based continuous unlock, and early cancellation support.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/sui-token-vesting" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="blockchain">
+          <div class="card-header">
+            <h3>move-by-example</h3>
+            <span class="lang-tag">Move</span>
+          </div>
+          <p class="card-desc">
+            Collection of practical Sui Move examples covering owned vs shared objects, AdminCap capabilities, custom coin minting, and events with full unit tests.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/move-by-example" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="blockchain">
+          <div class="card-header">
+            <h3>Move-on-Sui-VideoNFT</h3>
+            <span class="lang-tag">Move</span>
+          </div>
+          <p class="card-desc">
+            Video NFT smart contract package on Sui blockchain enabling minting, metadata updates, duration tracking, and burn operations.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/Move-on-Sui-VideoNFT" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="python">
+          <div class="card-header">
+            <h3>crypto-portfolio-tracker</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p class="card-desc">
+            Terminal CLI tool for tracking cryptocurrency holdings, live spot market prices, cost basis, unrealized P/L, and portfolio weightings with zero required dependencies.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/crypto-portfolio-tracker" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <div class="card-header">
+            <h3>x-follow-highlight</h3>
+            <span class="lang-tag">JavaScript</span>
+          </div>
+          <p class="card-desc">
+            Lightweight Chrome extension (Manifest V3) that highlights accounts following you on X with a high-contrast indicator badge. Language-independent detection.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/x-follow-highlight" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="python">
+          <div class="card-header">
+            <h3>Nous-Research</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p class="card-desc">
+            Multi-model AI chat interface built with Streamlit and Nous Research API. Supports conversation saving, system prompts, cost estimation, and PDF/CSV export.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/Nous-Research" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="python">
+          <div class="card-header">
+            <h3>efepro-ai</h3>
+            <span class="lang-tag">Python</span>
+          </div>
+          <p class="card-desc">
+            AI chat application with custom neon dark theme, persistent session storage, and multiple model selection via Nous Research inference backend.
+          </p>
+          <div class="card-footer">
+            <a href="https://github.com/bynextex/efepro-ai" target="_blank" rel="noopener noreferrer" class="btn btn-sm">View on GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Built by Metin (<a href="https://github.com/bynextex">@bynextex</a>). Connect on X at <a href="https://x.com/kuntekul">@kuntekul</a>.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
