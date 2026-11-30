@@ -12,10 +12,15 @@ function setTheme(theme) {
 const savedTheme = localStorage.getItem("theme") || "dark";
 setTheme(savedTheme);
 
+const lifecycleController = new AbortController();
+const { signal } = lifecycleController;
+
+window.addEventListener("pagehide", () => lifecycleController.abort(), { once: true });
+
 themeToggleBtn.addEventListener("click", () => {
   const currentTheme = root.getAttribute("data-theme");
   setTheme(currentTheme === "dark" ? "light" : "dark");
-});
+}, { signal });
 
 // Category filter logic
 const filterButtons = document.querySelectorAll(".filter-btn");
@@ -34,5 +39,5 @@ filterButtons.forEach((btn) => {
         card.style.display = "none";
       }
     });
-  });
+  }, { signal });
 });
